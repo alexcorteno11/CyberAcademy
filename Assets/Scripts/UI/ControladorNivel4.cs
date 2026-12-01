@@ -113,9 +113,22 @@ namespace CyberAcademy.UI
             textoPuntos.text = $"Puntos: {nivel.Acciones.PuntosDisponibles} de {nivel.Acciones.PuntosPorTurno}"
                 + $"   (Respaldar: {nivel.Acciones.CostoRespaldo} · Restaurar: {nivel.Acciones.CostoRestauracion})";
 
+            AccionesTurno acciones = nivel.Acciones;
             foreach (FilaArchivoUI fila in filas)
             {
-                fila.Refrescar(enPreparacion || enAtaque, enAtaque);
+                Archivo archivo = fila.Archivo;
+
+                bool puedeRespaldar = (enPreparacion || enAtaque)
+                    && archivo.Estado == EstadoArchivo.Sano
+                    && !archivo.TieneRespaldo
+                    && acciones.PuntosDisponibles >= acciones.CostoRespaldo;
+
+                bool puedeRestaurar = enAtaque
+                    && archivo.Estado != EstadoArchivo.Sano
+                    && archivo.TieneRespaldo
+                    && acciones.PuntosDisponibles >= acciones.CostoRestauracion;
+
+                fila.Refrescar(puedeRespaldar, puedeRestaurar);
             }
 
             botonIniciarAtaque.gameObject.SetActive(enPreparacion);

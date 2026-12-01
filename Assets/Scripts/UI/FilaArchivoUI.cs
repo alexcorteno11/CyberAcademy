@@ -15,6 +15,7 @@ namespace CyberAcademy.UI
         [SerializeField] private Button botonRestaurar;
 
         private Archivo archivo;
+        public Archivo Archivo => archivo;
 
         public void Configurar(Archivo archivoRecibido, Action<Archivo> alRespaldar, Action<Archivo> alRestaurar)
         {

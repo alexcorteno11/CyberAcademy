@@ -8,7 +8,7 @@ namespace CyberAcademy.Dominio.Juego
         private const int VidaMinimaParaGanar = 70;
         private const int ReputacionMinimaParaGanar = 0;
 
-        private const int PuntosPorTurno = 4;
+        private const int PuntosPorTurno = 3;
         private const int CostoRespaldo = 1;
         private const int CostoRestauracion = 2;
 
