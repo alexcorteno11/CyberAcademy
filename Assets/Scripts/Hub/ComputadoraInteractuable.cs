@@ -33,10 +33,11 @@ namespace CyberAcademy.Hub
         }
         private void Update()
         {
-            if(jugadorCerca && estado != EstadoComputadora.Bloqueada && Input.GetKeyDown(KeyCode.E))
+            if (jugadorCerca &&
+                estado == EstadoComputadora.Disponible &&
+                Input.GetKeyDown(KeyCode.E))
             {
                 InteraccionSolicitada?.Invoke(indiceNivel);
-                
             }
         }
 
@@ -80,7 +81,7 @@ namespace CyberAcademy.Hub
         }
         private void ActualizarAviso()
         {
-                avisoInteraccion.SetActive(jugadorCerca && estado != EstadoComputadora.Bloqueada);
+            avisoInteraccion.SetActive(jugadorCerca && estado == EstadoComputadora.Disponible);
         }
     }
 }
