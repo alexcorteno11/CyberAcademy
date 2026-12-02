@@ -75,8 +75,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -253,8 +253,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 26
+  m_fontSizeBase: 26
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -395,8 +395,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -721,7 +721,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.101960756, g: 0.7529412, b: 0.2517028, a: 1}
     m_HighlightedColor: {r: 0.40472588, g: 0.8018868, b: 0.49564224, a: 1}
     m_PressedColor: {r: 0.102127105, g: 0.4811321, b: 0.1888873, a: 1}
-    m_SelectedColor: {r: 0.8867924, g: 0.6577401, b: 0.26352793, a: 1}
+    m_SelectedColor: {r: 0.4039216, g: 0.8000001, b: 0.4901961, a: 1}
     m_DisabledColor: {r: 0.21176472, g: 0.23529413, b: 0.25490198, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
@@ -865,7 +865,7 @@ MonoBehaviour:
     m_NormalColor: {r: 0.10196079, g: 0.48627454, b: 0.75294125, a: 1}
     m_HighlightedColor: {r: 0.35088107, g: 0.6761171, b: 0.8962264, a: 1}
     m_PressedColor: {r: 0.08235294, g: 0.3254902, b: 0.48235297, a: 1}
-    m_SelectedColor: {r: 0.8862746, g: 0.65882355, b: 0.2627451, a: 1}
+    m_SelectedColor: {r: 0.34901962, g: 0.6745098, b: 0.8980393, a: 1}
     m_DisabledColor: {r: 0.21026167, g: 0.23403437, b: 0.254717, a: 0.5019608}
     m_ColorMultiplier: 1
     m_FadeDuration: 0.1
