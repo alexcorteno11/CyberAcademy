@@ -489,11 +489,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CyberAcademy.UI.PanelMisionUI
   textoMision: {fileID: 460591335}
---- !u!1 &234421365 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 963570008984064882, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
-  m_PrefabInstance: {fileID: 1241957129}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &237355056
 GameObject:
   m_ObjectHideFlags: 0
@@ -1526,11 +1521,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
---- !u!1 &560521357 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1109980685803708312, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
-  m_PrefabInstance: {fileID: 1241957129}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &647809879
 GameObject:
   m_ObjectHideFlags: 0
@@ -1641,11 +1631,6 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 1
   m_TargetDisplay: 0
---- !u!1 &698702145 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5626052189529501277, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
-  m_PrefabInstance: {fileID: 1241957129}
-  m_PrefabAsset: {fileID: 0}
 --- !u!212 &715219473 stripped
 SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 6737135936128247274, guid: c4313781696ab284dbc80a4be9539b94, type: 3}
@@ -5437,6 +5422,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: EscritorioFrontNivel5
       objectReference: {fileID: 0}
+    - target: {fileID: 1109980685803708312, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1862248445327696502, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.7673502
@@ -5477,44 +5466,20 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5626052189529501277, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 963570008984064882, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1241957134}
-    - targetCorrespondingSourceObject: {fileID: 5626052189529501277, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 1109980685803708312, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
 --- !u!4 &1241957130 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1862248445327696502, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
   m_PrefabInstance: {fileID: 1241957129}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1241957134
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 234421365}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9016dcbc2a9e4cb4ca4b45f835a37a79, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CyberAcademy.Hub.ComputadoraInteractuable
-  indiceNivel: 4
-  avisoInteraccion: {fileID: 698702145}
-  spriteComputadora: {fileID: 1890971714}
-  marcadorSiguiente: {fileID: 560521357}
-  colorDisponible: {r: 1, g: 1, b: 1, a: 1}
-  colorCompletada: {r: 0.5, g: 1, b: 0.5, a: 1}
-  colorBloqueada: {r: 0.6, g: 0.6, b: 0.65, a: 1}
 --- !u!1 &1256847447
 GameObject:
   m_ObjectHideFlags: 0
@@ -5899,7 +5864,6 @@ MonoBehaviour:
   - {fileID: 1531574772}
   - {fileID: 1544912959}
   - {fileID: 1544375321}
-  - {fileID: 1241957134}
   jugador: {fileID: 1146014940}
   escritorio: {fileID: 134375337}
   textoObjetivo: {fileID: 1432701817}
@@ -7556,11 +7520,6 @@ Transform:
 SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8150937480407527384, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
   m_PrefabInstance: {fileID: 5794982082704891695}
-  m_PrefabAsset: {fileID: 0}
---- !u!212 &1890971714 stripped
-SpriteRenderer:
-  m_CorrespondingSourceObject: {fileID: 8150937480407527384, guid: fa2fce15b5617154ebe1d6aa3f317e1b, type: 3}
-  m_PrefabInstance: {fileID: 1241957129}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1935588898 stripped
 GameObject:
