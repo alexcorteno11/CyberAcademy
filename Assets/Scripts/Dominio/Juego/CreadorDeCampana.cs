@@ -14,7 +14,7 @@ namespace CyberAcademy.Dominio.Juego
 
             niveles.Add(CreadorDeNivel1.CrearNivel1);
             niveles.Add(CreadorDeNivel2.CrearNivel2);
-            niveles.Add(() => CrearNivelPlaceholder("Nivel 3"));
+            niveles.Add(CreadorDeNivel3.CrearNivel3);
             niveles.Add(() => CrearNivelPlaceholder("Nivel 4"));
             niveles.Add(() => CrearNivelPlaceholder("Nivel 5"));
 

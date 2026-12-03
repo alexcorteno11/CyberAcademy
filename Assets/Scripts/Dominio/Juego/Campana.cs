@@ -73,16 +73,28 @@ namespace CyberAcademy.Dominio.Juego
             }
             return indiceNivel <= NivelMaximoDesbloqueado;
         }
-        
+
         public bool SeleccionarNivel(int indiceNivel)
         {
-            if (EstaDesbloqueado(indiceNivel))
+            if (EstaCompletada)
             {
-                IndiceNivelActual = indiceNivel;
-                NivelActual = ConstruirNivel(IndiceNivelActual);
-                return true;
+                return false;
             }
-            return false;
+
+            if (!EstaDesbloqueado(indiceNivel))
+            {
+                return false;
+            }
+
+            if (indiceNivel != NivelMaximoDesbloqueado)
+            {
+                return false;
+            }
+
+            IndiceNivelActual = indiceNivel;
+            NivelActual = ConstruirNivel(IndiceNivelActual);
+
+            return true;
         }
 
         private Nivel ConstruirNivel(int indiceNivel)
