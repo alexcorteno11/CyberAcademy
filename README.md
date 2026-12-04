@@ -10,7 +10,7 @@ Proyecto final de la materia de Programación Orientada a Objetos, Universidad T
 
 | Nivel 3: Malware          | Nivel 4: Ransomware       | Campaña completada                         |
 | ------------------------- | ------------------------- | ------------------------------------------ |
-| ![Nivel 3](docs/nvl3.png) | ![Nivel 4](docs/nvl4.png) | ![Campaña completada](docs/completada.png) |
+| ![Nivel 3](docs/nvl3.png) | ![Nivel 4](docs/nvl4.png) | ![Campaña completada](docs/completado.png) |
 
 ## Cómo se juega
 
